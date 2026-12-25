@@ -1,0 +1,4 @@
+numpy
+Pillow
+onnx
+tensorrt-cu12>=11,<12
